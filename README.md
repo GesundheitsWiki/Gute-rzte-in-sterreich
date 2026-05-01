@@ -72,14 +72,6 @@ Bitte achte dabei auf unsere [Contribution Guidelines](CONTRIBUTING.md) und den 
 
 ---
 
-## ⚖️ Rechtliches & Datenschutz
-
-Alle medizinischen Inhalte auf GesundheitsWiki.at dienen ausschließlich der allgemeinen Information und ersetzen **keine** professionelle medizinische Beratung, Diagnose oder Behandlung. Im Zweifelsfall immer einen Arzt aufsuchen.
-
-Die Verarbeitung personenbezogener Daten erfolgt gemäß der **DSGVO** und dem österreichischen **Datenschutzgesetz (DSG)**. Details entnehmen Sie bitte unserer [Datenschutzerklärung](https://www.gesundheitswiki.at/datenschutz).
-
----
-
 ## 📬 Kontakt
 
 - 🌐 Website: [www.gesundheitswiki.at](https://www.gesundheitswiki.at)

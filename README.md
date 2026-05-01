@@ -48,28 +48,6 @@ Unser Ziel ist es, Menschen in Österreich dabei zu helfen, den richtigen Arzt z
 
 ---
 
-## 🚀 Lokale Entwicklung
-
-```bash
-# Repository klonen
-git clone https://github.com/dein-username/gesundheitswiki.git
-cd gesundheitswiki
-
-# Abhängigkeiten installieren
-npm install
-
-# Umgebungsvariablen einrichten
-cp .env.example .env.local
-# .env.local anpassen (Datenbankverbindung, API-Keys etc.)
-
-# Entwicklungsserver starten
-npm run dev
-```
-
-Die Anwendung ist dann unter `http://localhost:3000` verfügbar.
-
----
-
 ## 🤝 Beitragen
 
 Wir freuen uns über jeden Beitrag zur Verbesserung von GesundheitsWiki.at!
@@ -105,7 +83,7 @@ Die Verarbeitung personenbezogener Daten erfolgt gemäß der **DSGVO** und dem �
 ## 📬 Kontakt
 
 - 🌐 Website: [www.gesundheitswiki.at](https://www.gesundheitswiki.at)
-- 📧 E-Mail: kontakt@gesundheitswiki.at
+- 📧 E-Mail: contact@gesundheitswiki.at
 - 📍 Standort: Wien, Österreich
 
 ---
